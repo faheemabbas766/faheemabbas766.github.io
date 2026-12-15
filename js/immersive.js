@@ -114,13 +114,13 @@
         const el = en.target;
         el.classList.add('fx-in');
         io.unobserve(el);
-        setTimeout(() => el.classList.remove('fx-reveal', 'fx-in'), 1000);
+        setTimeout(() => el.classList.remove('fx-reveal', 'fx-in'), 700);
       });
-    }, { rootMargin: '0px 0px -8% 0px' });
+    }, { rootMargin: '0px 0px 10% 0px' });
     targets.forEach((el, i) => {
-      if (el.getBoundingClientRect().top < innerHeight * 0.92) return;
+      if (el.getBoundingClientRect().top < innerHeight * 1.05) return;
       el.classList.add('fx-reveal');
-      el.style.transitionDelay = `${(i % 3) * 70}ms`;
+      el.style.transitionDelay = `${(i % 3) * 50}ms`;
       io.observe(el);
     });
   }
