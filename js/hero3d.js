@@ -14,7 +14,6 @@ const hero = document.querySelector('body[data-page=home] .hero');
 const slot = hero && hero.querySelector('.hero-visual');
 const debug = /[?&]gldebug/.test(location.search);
 function note(msg) { if (!debug) return; const el = document.createElement('p'); el.className = 'gl-debug'; el.textContent = 'gl: ' + msg; document.body.prepend(el); }
-if (hero && slot) start().then(r => note(r || 'started')).catch(e => { hero.classList.remove('has-3d', 'has-3d-ready'); note('error ' + (e && e.message)); });
 
 const SHOTS = 'assets/screens/';
 const DEVICES = [
@@ -433,3 +432,6 @@ function dotTexture() {
   g.fillStyle = grad; g.fillRect(0, 0, 64, 64);
   return new THREE.CanvasTexture(c);
 }
+
+/* Start last, so every constant above is ready before the scene is built. */
+if (hero && slot) start().then(r => note(r || 'started')).catch(e => { hero.classList.remove('has-3d', 'has-3d-ready'); note('error ' + (e && e.message)); });
