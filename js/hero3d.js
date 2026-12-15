@@ -21,13 +21,13 @@ const DEVICES = [
   { id: 'invoice-maker-easy-bill', name: 'Invoice Maker', line: 'Invoices, clients and PDF sharing', tint: '#3b8bff', screens: ['invoice-1', 'invoice-2', 'invoice-3'],
     pos: [0, 0, 1.1], rot: [0.02, -0.22, 0.02], posN: [0, 0, 1.1] },
   { id: 'islamabad-club-app', name: 'Islamabad Club', line: 'Members, food orders and billing', tint: '#ffc21a', screens: ['club-2', 'club-3', 'club-1', 'club-4'],
-    pos: [-2.75, -0.25, -0.2], rot: [0.03, 0.42, 0.05], posN: [-1.95, -0.2, -1.2] },
+    pos: [-2.4, -0.25, -0.8], rot: [0.03, 0.42, 0.05], posN: [-1.95, -0.2, -1.2] },
   { id: 'galore', name: 'Galore', line: 'Food and parcel delivery', tint: '#ff6a2b', screens: ['galore-1', 'galore-2'],
-    pos: [2.75, -0.1, -0.3], rot: [-0.02, -0.5, -0.05], posN: [1.95, -0.1, -1.3] },
+    pos: [2.4, -0.1, -0.9], rot: [-0.02, -0.5, -0.05], posN: [1.95, -0.1, -1.3] },
   { id: 'kiwi-live-stream-video-chat', name: 'Kiwi Live', line: 'Live rooms and video chat', tint: '#16f2b0', screens: ['kiwi-1'],
-    pos: [-4.55, 0.95, -3.4], rot: [0, 0.58, 0.04], wide: true },
+    pos: [-1.35, 1.6, -2.9], rot: [0.02, 0.3, 0.03], wide: true },
   { id: 'smartiptv', name: 'Smart IPTV', line: 'Android TV streaming app', tint: '#ff3b3b', screens: ['tv-1', 'tv-3', 'tv-2'], tv: true,
-    pos: [2.3, 2.6, -4.3], rot: [0.06, -0.32, 0], posN: [0, 2.55, -4.6] }
+    pos: [1.6, 2.45, -4.6], rot: [0.06, -0.32, 0], posN: [0, 2.55, -4.6] }
 ];
 
 async function start() {
@@ -116,7 +116,7 @@ async function start() {
   });
   flutter.children.forEach(m => m.geometry.translate(0, 0, -0.8));
   flutter.scale.setScalar(0.075);
-  flutter.position.set(-1.6, 2.85, -2.6);
+  flutter.position.set(-2.7, 2.9, -1.6);
   cluster.add(flutter);
 
   /* Orbit rings with light packets travelling on them. */
@@ -212,7 +212,7 @@ async function start() {
     camera.aspect = w / h;
     camera.updateProjectionMatrix();
     const s = slot.getBoundingClientRect();
-    narrow = s.width / Math.max(1, s.height) < 1.05;
+    narrow = matchMedia('(max-width: 820px)').matches;
     /* Lay the devices out at rest, measure them and centre the cluster on the visual column. */
     world.position.set(0, 0, 0); world.rotation.set(0, 0, 0); world.scale.setScalar(1); cluster.position.set(0, 0, 0);
     items.forEach(it => {
@@ -319,7 +319,7 @@ async function start() {
       }
     });
     flutter.rotation.y = t * 0.55;
-    flutter.position.y = 2.85 + Math.sin(t * 0.8) * 0.12;
+    flutter.position.y = 2.9 + Math.sin(t * 0.8) * 0.12;
     ring1.rotation.z = t * 0.08; ring2.rotation.z = -t * 0.11;
     packets.forEach(p => { const a = p.a + t * p.s; p.m.position.set(Math.cos(a) * p.r, Math.sin(a) * p.r, 0); });
     floorMat.uniforms.uTime.value = t;
@@ -337,7 +337,7 @@ async function start() {
     });
     if (focus && focus.lift > 0.5) {
       const d = focus.d;
-      top.set(0, d.tv ? 1.55 : 2.5, 0.2);
+      top.set(0, d.tv ? -1.55 : 2.5, 0.2);
       focus.g.localToWorld(top);
       proj.copy(top).project(camera);
       const cardKey = d.id + (pinned === focus ? ':pinned' : '');
@@ -348,7 +348,7 @@ async function start() {
         card.children[1].textContent = d.line;
         card.children[2].textContent = touch ? (pinned === focus ? 'Tap again to open' : 'Tap to explore') : 'Click to view project';
       }
-      card.style.transform = `translate(${(proj.x * 0.5 + 0.5) * r.width}px,${(-proj.y * 0.5 + 0.5) * r.height}px) translate(-50%,-100%)`;
+      card.style.transform = `translate(${(proj.x * 0.5 + 0.5) * r.width}px,${(-proj.y * 0.5 + 0.5) * r.height}px) translate(-50%,${d.tv ? '18px' : '-100%'})`;
       card.classList.add('on');
     } else card.classList.remove('on');
     hint.classList.toggle('on', intro > 3);
