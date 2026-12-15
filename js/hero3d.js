@@ -27,7 +27,7 @@ async function start() {
 
   renderer.setPixelRatio(Math.min(devicePixelRatio || 1, small ? 1.6 : 2));
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.05;
+  renderer.toneMappingExposure = 1.15;
   renderer.setClearColor(0x040a16, 1);
   const canvas = renderer.domElement;
   canvas.className = 'hero-gl';
@@ -173,7 +173,7 @@ async function start() {
     anchor.copy(camera.position).add(v.multiplyScalar(-camera.position.z / v.z));
     const viewH = 2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * camera.position.z;
     const wantH = (s.height / h) * viewH, wantW = (s.width / w) * viewH * camera.aspect;
-    fit = Math.min(wantH / 7.4, wantW / 8.6, 1.25);
+    fit = Math.min(wantH / 6.4, wantW / 7.0, 1.25);
     world.scale.setScalar(fit);
     world.position.copy(anchor);
   }
