@@ -21,3 +21,5 @@ Independent voice AI product by Faheem Abbas. Cloud-connected Android gateway, U
 ## Other RexWise products
 - [Hostel Manager](https://rexwise.com/hostel-management-software/): room and bed allocation, residents, fees, dues and receipts.
 - [GymDesk](https://faheemabbas766.github.io/projects.html#gymdesk): memberships, renewals, front-desk check-ins and branch roles. Demo enquiries through RexWise.
+- [Mehmaan — AI Agent for Event Halls](https://faheemabbas766.github.io/projects.html#mehmaan-ai-agent): pilot voice AI agent that answers calls, replies on Instagram and WhatsApp, and takes bookings in Urdu and English.
+- [Water Sort & Ball Sort Puzzle](https://play.google.com/store/apps/details?id=com.rexwise.colorsort): Flutter puzzle game published on Google Play under RexWise.
