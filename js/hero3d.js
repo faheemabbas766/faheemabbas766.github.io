@@ -11,7 +11,9 @@ import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 
 const hero = document.querySelector('body[data-page=home] .hero');
 const slot = hero && hero.querySelector('.hero-visual');
-if (hero && slot) start().catch(() => hero.classList.remove('has-3d'));
+const debug = /[?&]gldebug/.test(location.search);
+function note(msg) { if (!debug) return; const el = document.createElement('p'); el.className = 'gl-debug'; el.textContent = 'gl: ' + msg; document.body.prepend(el); }
+if (hero && slot) start().then(r => note(r || 'started')).catch(e => { hero.classList.remove('has-3d'); note('error ' + (e && e.message)); });
 
 async function start() {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -20,8 +22,8 @@ async function start() {
   let renderer;
   try {
     renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
-  } catch (e) { return; }
-  if (!renderer.getContext()) return;
+  } catch (e) { return 'no webgl: ' + e.message; }
+  if (!renderer.getContext()) return 'no context';
 
   renderer.setPixelRatio(Math.min(devicePixelRatio || 1, small ? 1.6 : 2));
   renderer.toneMapping = THREE.ACESFilmicToneMapping;

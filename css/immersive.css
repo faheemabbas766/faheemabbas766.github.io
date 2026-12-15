@@ -9,7 +9,7 @@
   --glow:0 0 0 1px rgba(120,200,255,.08),0 24px 60px rgba(0,0,0,.45),0 0 80px rgba(19,185,253,.06);
 }
 html{background:var(--bg)}
-body{color:var(--ink);background:
+body{overflow-x:clip;color:var(--ink);background:
   radial-gradient(1200px 700px at 85% -10%,rgba(19,185,253,.16),transparent 60%),
   radial-gradient(900px 600px at -10% 30%,rgba(2,86,155,.28),transparent 60%),
   radial-gradient(800px 500px at 60% 110%,rgba(0,200,150,.1),transparent 60%),
@@ -168,3 +168,5 @@ main,footer,.site-header{position:relative;z-index:1}
 .work-card:hover .work-screen{transform:rotate(0) translateY(-8px) scale(1.04) !important}
 .work-card:hover .work-symbol{transform:rotate(0) scale(1.08);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 @media(prefers-reduced-motion:reduce){.tech-track,.work-card::after,.pr-card::after,body[data-page=home] .hero h1{animation:none !important}.cursor-light{display:none}}
+html{overflow-x:clip}
+body[data-page=home] .hero .eyebrow{background:none !important;padding:0 !important;border:0 !important}
