@@ -124,4 +124,15 @@
       io.observe(el);
     });
   }
+  /* 5. A soft light that follows the cursor across the page. */
+  if (finePointer && !reduce) {
+    const light = document.createElement('div');
+    light.className = 'cursor-light';
+    light.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(light);
+    let lx = innerWidth / 2, ly = innerHeight / 3, cx = lx, cy = ly;
+    addEventListener('pointermove', e => { lx = e.clientX; ly = e.clientY; }, { passive: true });
+    const follow = () => { cx += (lx - cx) * 0.12; cy += (ly - cy) * 0.12; light.style.transform = `translate(${cx}px,${cy}px)`; requestAnimationFrame(follow); };
+    requestAnimationFrame(follow);
+  }
 })();
