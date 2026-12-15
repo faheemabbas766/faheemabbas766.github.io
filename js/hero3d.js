@@ -17,11 +17,11 @@ function note(msg) { if (!debug) return; const el = document.createElement('p');
 
 const SHOTS = 'assets/screens/';
 const DEVICES = [
-  { id: 'invoice-maker-easy-bill', name: 'Invoice Maker', line: 'Invoices, clients and PDF sharing', tint: '#3b8bff', screens: ['invoice-1', 'invoice-2', 'invoice-3'],
+  { id: 'invoice-maker-easy-bill', name: 'Invoice Maker', line: 'iPhone + Android · invoices and PDF sharing', ios: true, tint: '#3b8bff', screens: ['invoice-1', 'invoice-2', 'invoice-3'],
     pos: [0, 0, 1.1], rot: [0.02, -0.22, 0.02], posN: [0, 0, 1.1] },
   { id: 'islamabad-club-app', name: 'Islamabad Club', line: 'Members, food orders and billing', tint: '#ffc21a', screens: ['club-2', 'club-3', 'club-1', 'club-4'],
     pos: [-2.4, -0.25, -0.8], rot: [0.03, 0.42, 0.05], posN: [-1.95, -0.2, -1.2] },
-  { id: 'galore', name: 'Galore', line: 'Food and parcel delivery', tint: '#ff6a2b', screens: ['galore-1', 'galore-2'],
+  { id: 'galore', name: 'Galore', line: 'iPhone + Android · food and parcel delivery', ios: true, tint: '#ff6a2b', screens: ['galore-1', 'galore-2'],
     pos: [2.4, -0.1, -0.9], rot: [-0.02, -0.5, -0.05], posN: [1.95, -0.1, -1.3] },
   { id: 'kiwi-live-stream-video-chat', name: 'Kiwi Live', line: 'Live rooms and video chat', tint: '#16f2b0', screens: ['kiwi-1'],
     pos: [-1.35, 1.6, -2.9], rot: [0.02, 0.3, 0.03], wide: true },
@@ -85,19 +85,27 @@ async function start() {
   const phoneScreen = new THREE.PlaneGeometry(2.08, 4.44);
   const tvBody = new RoundedBoxGeometry(4.8, 2.78, 0.16, 4, 0.08);
   const tvScreen = new THREE.PlaneGeometry(4.62, 2.6);
+  /* iPhones: titanium frame, rounder corners and a Dynamic Island. */
+  const iosMat = new THREE.MeshPhysicalMaterial({ color: 0xa7a39b, metalness: 1, roughness: 0.3, clearcoat: 0.6, clearcoatRoughness: 0.2, envMapIntensity: 1.6 });
+  const iosBody = new RoundedBoxGeometry(2.22, 4.58, 0.26, 10, 0.42);
+  const islandShape = new THREE.Shape();
+  { const w = 0.32, h = 0.095, r = 0.095; islandShape.moveTo(-w + r, -h); islandShape.lineTo(w - r, -h); islandShape.absarc(w - r, 0, r, -Math.PI / 2, Math.PI / 2); islandShape.lineTo(-w + r, h); islandShape.absarc(-w + r, 0, r, Math.PI / 2, Math.PI * 1.5); }
+  const islandGeo = new THREE.ShapeGeometry(islandShape, 12);
+  const islandMat = new THREE.MeshBasicMaterial({ color: 0x000000 });
   const haloTex = glowTexture(['rgba(255,255,255,0.9)', 'rgba(255,255,255,0.22)', 'rgba(255,255,255,0)']);
 
   const items = DEVICES.map((d, i) => {
     const g = new THREE.Group();
     const tint = new THREE.Color(d.tint);
-    const body = new THREE.Mesh(d.tv ? tvBody : phoneBody, bodyMat);
-    const sz = d.tv ? [4.62, 2.6, 0.06] : [2.08, 4.44, 0.27];
+    const body = new THREE.Mesh(d.tv ? tvBody : d.ios ? iosBody : phoneBody, d.ios ? iosMat : bodyMat);
+    const sz = d.tv ? [4.62, 2.6, 0.06] : [2.08, 4.44, d.ios ? 0.36 : 0.27];
     const mat = screenMaterial(tex[d.screens[0]], tex[d.screens[1 % d.screens.length]], sz, tint);
     const screen = new THREE.Mesh(d.tv ? tvScreen : phoneScreen, mat);
     screen.position.z = d.tv ? 0.082 : 0.142;
     const halo = new THREE.Mesh(new THREE.PlaneGeometry(d.tv ? 9 : 5.2, d.tv ? 6 : 8.4), new THREE.MeshBasicMaterial({ map: haloTex, color: tint, transparent: true, opacity: 0.18, depthWrite: false, blending: THREE.AdditiveBlending, fog: false }));
     halo.position.z = -0.35;
     g.add(halo, body, screen);
+    if (d.ios) { const island = new THREE.Mesh(islandGeo, islandMat); island.position.set(0, 2.0, 0.155); g.add(island); }
     cluster.add(g);
     return { d, g, body, screen, halo, mat, idx: 0, next: 1 % d.screens.length, swapAt: 2.8 + i * 0.85, swapT: -1, lift: 0, base: d.pos, delay: i * 0.13 };
   });
@@ -174,7 +182,7 @@ async function start() {
   scene.add(dust);
 
   /* Crisp HTML tags pinned to points in the scene. */
-  const tags = [['Flutter', [-3.4, -2.3, 1.2]], ['Kotlin', [3.9, -1.9, 0.4]], ['Firebase', [-0.4, 3.0, -1.4]], ['Gemini AI', [4.0, 1.4, -0.6]]].map(([t, p]) => {
+  const tags = [['Flutter', [-3.4, -2.3, 1.2]], ['Kotlin', [3.9, -1.9, 0.4]], ['Firebase', [-0.4, 3.0, -1.4]], ['Gemini AI', [4.0, 1.4, -0.6]], ['iOS', [-3.9, 0.9, 0.3]]].map(([t, p]) => {
     const el = document.createElement('span');
     el.className = 'hero-tag'; el.textContent = t; el.setAttribute('aria-hidden', 'true');
     hero.appendChild(el);
