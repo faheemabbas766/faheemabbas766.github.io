@@ -27,6 +27,14 @@ BS Computer Science, PMAS Arid University, October 2020–October 2024. CGPA 3.6
 
 ## Selected projects
 
+### Mehmaan — AI Agent for Event Halls
+
+Independent pilot. An AI agent for event halls that answers phone calls by voice, replies on Instagram and WhatsApp, and takes booking requests in Urdu and English. Gemini Live voice server with a Pakistani SIM connected through an Android SIP bridge; a real outbound call on a Pixel 7 Pro was verified on 24 October 2026. Source is private.
+
+### Water Sort & Ball Sort Puzzle
+
+Independent Flutter game published on Google Play under RexWise (https://play.google.com/store/apps/details?id=com.rexwise.colorsort). Procedural, validated levels for ball and liquid modes; Cubit state; daily challenges; AdMob with consent; Firebase Analytics and Crashlytics; in-app review and update.
+
 ### Invoice Maker: Easy Bill
 
 Flutter UI flows for invoice creation, estimates, receipts, payment status, validation, and release polish

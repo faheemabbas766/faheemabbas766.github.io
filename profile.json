@@ -83,6 +83,34 @@
       ]
     },
     {
+      "name": "Mehmaan — AI Agent for Event Halls",
+      "category": "web",
+      "summary": "Independent pilot: AI agent for event halls that answers calls by voice, replies on Instagram and WhatsApp, and takes booking requests in Urdu and English. Source is private.",
+      "url": "https://faheemabbas766.github.io/projects.html#mehmaan-ai-agent",
+      "details": [
+        "Gemini Live voice server with a Pakistani SIM connected through an Android SIP bridge",
+        "Real outbound call on a Pixel 7 Pro verified on 24 October 2026",
+        "SIP digest authentication and automated protocol and G.711 audio tests"
+      ]
+    },
+    {
+      "name": "Water Sort & Ball Sort Puzzle",
+      "category": "flutter",
+      "summary": "Independent Flutter puzzle game published on Google Play under RexWise.",
+      "url": "https://faheemabbas766.github.io/projects.html#water-sort-ball-sort-puzzle",
+      "details": [
+        "Procedural level generators and validator for ball and liquid modes",
+        "Cubit state for game play, progress and settings; daily challenges",
+        "AdMob with consent, Firebase Analytics and Crashlytics, in-app review and update"
+      ],
+      "links": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.rexwise.colorsort",
+          "label": "Play Store"
+        }
+      ]
+    },
+    {
       "name": "Invoice Maker: Easy Bill",
       "category": "flutter",
       "summary": "Flutter UI flows for invoice creation, estimates, receipts, payment status, validation, and release polish",
