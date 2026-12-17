@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#040a14" />
+    <meta name="description" content="How the Flutter tool used to misread android.useAndroidX in gradle.properties, with commented-out lines counted and spaced lines missed, and how the parsing fix works." />
+    <meta name="author" content="Faheem Abbas" />
+    <meta name="keywords" content="Flutter android.useAndroidX, gradle.properties AndroidX Flutter, Flutter AndroidX detection, flutter_tools isAppUsingAndroidX, Flutter Android build gradle.properties" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+    <link rel="canonical" href="https://faheemabbas766.github.io/flutter-android-useandroidx-gradle-properties.html" />
+    <link rel="alternate" hreflang="en" href="https://faheemabbas766.github.io/flutter-android-useandroidx-gradle-properties.html" />
+    <link rel="alternate" hreflang="x-default" href="https://faheemabbas766.github.io/flutter-android-useandroidx-gradle-properties.html" />
+    <link rel="me" href="https://github.com/faheemabbas766" />
+    <link rel="me" href="https://linkedin.com/in/faheemabbas766" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Faheem Abbas Portfolio" />
+    <meta property="og:title" content="Flutter and android.useAndroidX: comments and spaces in gradle.properties" />
+    <meta property="og:description" content="How the Flutter tool used to misread android.useAndroidX in gradle.properties, with commented-out lines counted and spaced lines missed, and how the parsing fix works." />
+    <meta property="og:url" content="https://faheemabbas766.github.io/flutter-android-useandroidx-gradle-properties.html" />
+    <meta property="og:image" content="https://faheemabbas766.github.io/assets/og-home.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Flutter and android.useAndroidX: comments and spaces in gradle.properties" />
+    <meta name="twitter:description" content="How the Flutter tool used to misread android.useAndroidX in gradle.properties, with commented-out lines counted and spaced lines missed, and how the parsing fix works." />
+    <meta name="geo.region" content="PK-IS" />
+    <meta name="geo.placename" content="Islamabad" />
+    <title>Flutter android.useAndroidX in gradle.properties: comments and spaces | Faheem Abbas</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" /></noscript>
+    <link href="css/styles.min.css" rel="stylesheet" />
+      <link href="css/refresh.css?v=20261006-4" rel="stylesheet" />
+  <link rel="alternate" type="text/markdown" href="https://faheemabbas766.github.io/profile.md" title="Public professional profile" />
+<link rel="alternate" type="application/json" href="https://faheemabbas766.github.io/profile.json" title="Structured public profile" />
+<link href="css/immersive.css?v=20261218-1" rel="stylesheet" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://faheemabbas766.github.io/#faheem-abbas", "name": "Faheem Abbas", "url": "https://faheemabbas766.github.io/", "image": "https://faheemabbas766.github.io/assets/profile-hero.jpg", "jobTitle": "Flutter Developer and Mobile Software Engineer", "email": "mailto:faheemabbas766@gmail.com", "homeLocation": {"@type": "Place", "name": "Islamabad, Pakistan"}, "nationality": {"@type": "Country", "name": "Pakistan"}, "knowsLanguage": ["English", "Urdu"], "sameAs": ["https://github.com/faheemabbas766", "https://www.linkedin.com/in/faheemabbas766/"], "knowsAbout": ["Flutter", "Dart", "Kotlin", "Android", "iOS app development", "Android TV", "Jetpack Compose", "Firebase", "Supabase", "REST APIs", "BLoC", "Provider", "GetX", "Media3", "App size optimization", "Gemini API", "OpenAI API integrations", "Voice AI agents", "Open source contribution to Flutter"], "alumniOf": {"@type": "CollegeOrUniversity", "name": "PMAS Arid University"}}</script>
+        <script type="application/ld+json">{"@type": "TechArticle", "@id": "https://faheemabbas766.github.io/flutter-android-useandroidx-gradle-properties.html#article", "headline": "Flutter and android.useAndroidX: why comments and spaces in gradle.properties used to matter", "description": "How the Flutter tool used to misread android.useAndroidX in gradle.properties, with commented-out lines counted and spaced lines missed, and how the parsing fix works.", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "author": {"@id": "https://faheemabbas766.github.io/#faheem-abbas"}, "publisher": {"@id": "https://faheemabbas766.github.io/#faheem-abbas"}, "image": "https://faheemabbas766.github.io/assets/og-home.jpg", "mainEntityOfPage": "https://faheemabbas766.github.io/flutter-android-useandroidx-gradle-properties.html", "about": ["Flutter", "Android", "Gradle", "AndroidX"], "citation": ["https://github.com/flutter/flutter/pull/188372", "https://github.com/flutter/flutter/issues/188306"], "@context": "https://schema.org", "url": "https://faheemabbas766.github.io/flutter-android-useandroidx-gradle-properties.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "url": "https://faheemabbas766.github.io/", "name": "Faheem Abbas Portfolio"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://faheemabbas766.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Flutter android.useAndroidX in gradle.properties", "item": "https://faheemabbas766.github.io/flutter-android-useandroidx-gradle-properties.html"}]}</script>
+</head>
+  <body data-page="case-study">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">
+          <span class="brand-avatar-wrap">
+            <img class="brand-avatar" src="assets/profile-avatar-64.webp" srcset="assets/profile-avatar-64.webp 1x, assets/profile-avatar.webp 2x" alt="Faheem Abbas" width="32" height="32" decoding="async" />
+          </span>
+          Faheem Abbas
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+          <i class="bi bi-list"></i>
+        </button>
+        <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="flutter-contributors-pakistan.html">Flutter Contributor</a>
+          <a href="resume.html">Resume</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="page-shell">
+<section class="container work-intro">
+<div>
+<div class="eyebrow">Flutter article / Android build</div>
+<h1>Flutter and android.useAndroidX: why comments and spaces in gradle.properties used to matter</h1>
+<p>The Flutter tool checks whether your Android app uses AndroidX by reading <code>gradle.properties</code>. Until my fix, that check was a plain text search, so a commented-out line could count as “yes” and a perfectly valid line with spaces could count as “no”.</p>
+<p class="article-meta">By <a href="flutter-contributors-pakistan.html">Faheem Abbas</a>, Flutter contributor · <time datetime="2026-12-17">17 December 2026</time></p>
+</div>
+</section>
+<section class="section">
+<div class="container article-body">
+
+<h2>The short version</h2>
+<ul>
+<li><strong>Where:</strong> <code>isAppUsingAndroidX</code> in the Flutter tool’s Android Gradle code.</li>
+<li><strong>The bug:</strong> it looked for the exact text <code>android.useAndroidX=true</code> anywhere in <code>gradle.properties</code>.</li>
+<li><strong>The fix:</strong> it now reads <code>android.useAndroidX</code> as a real property (<a href="https://github.com/flutter/flutter/pull/188372" target="_blank" rel="noopener noreferrer">flutter/flutter#188372</a>, merged July 2026, part of <a href="https://github.com/flutter/flutter/issues/188306" target="_blank" rel="noopener noreferrer">#188306</a>).</li>
+</ul>
+
+<h2>Two ways a text search goes wrong</h2>
+<p><strong>A false yes.</strong> This file has AndroidX switched off, because the line is a comment. A text search still finds <code>android.useAndroidX=true</code> inside it:</p>
+<pre><code># gradle.properties
+#android.useAndroidX=true</code></pre>
+<p><strong>A false no.</strong> Gradle accepts spaces around <code>=</code>, so this line turns AndroidX on. The exact text <code>android.useAndroidX=true</code> is not there, so a text search misses it:</p>
+<pre><code># gradle.properties
+android.useAndroidX = true</code></pre>
+
+<h2>What changed</h2>
+<p>The tool now goes through <code>gradle.properties</code> line by line, skips comments, and reads the key and value the way a properties file is meant to be read, spaces included. I added tests to the tool’s Gradle test suite so the old behaviour can’t come back. Projects that don’t set the property at all behave exactly as before.</p>
+<p>The change was reviewed by the Flutter Android team, who picked it as the preferred fix among two pull requests for the same problem.</p>
+
+<h2>What to check in your project</h2>
+<ol>
+<li>Open <code>android/gradle.properties</code>.</li>
+<li>Keep one uncommented <code>android.useAndroidX=true</code> line if your app uses AndroidX, which every current Flutter app does.</li>
+<li>Delete old commented-out copies, so the file says one clear thing to every tool that reads it.</li>
+</ol>
+
+<h2>Need help with a Flutter Android build?</h2>
+<p>I’m a Flutter developer in Islamabad with merged contributions to the Flutter tool and packages, listed on my <a href="flutter-contributors-pakistan.html">Flutter contributions page</a>. I also wrote about <a href="flutter-android-app-links-application-id.html">Android App Links and the application ID</a>. <a href="hire-remote-flutter-developer.html">Hire a remote Flutter developer</a> or <a href="contact.html">get in touch</a>.</p>
+</div>
+</section>
+<section class="container work-end">
+<div>
+<div class="eyebrow">Remote Flutter &amp; Android work</div>
+<h2>Android build giving<br>you trouble?</h2>
+<p>Full-time roles &amp; scoped contracts · Islamabad · Remote for EU and US teams</p>
+</div>
+<div class="button-row">
+<a class="button" href="mailto:faheemabbas766@gmail.com?subject=Flutter%20Android%20build%20help">Email me</a>
+<a class="button-secondary" href="hire-remote-flutter-developer.html">Hire me</a>
+</div>
+</section>
+
+</main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>© 2026 Faheem Abbas. Resume, experience, and mobile product focus.</div>
+        <div class="footer-links"><a href="hire-remote-flutter-developer.html">Hire a remote Flutter developer</a>
+          <a href="hire-remote-android-developer.html">Remote Android developer</a>
+          <a href="hostel-management-software-pakistan.html">Hostel management software</a>
+          <a href="gym-management-software-pakistan.html">Gym management software</a>
+          <a href="articles.html">Flutter articles</a>
+          <a href="profile.html">Profile summary</a>
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/site.js?v=20261218-1" defer></script>
+  <script src="js/immersive.js?v=20261218-1" defer></script>
+</body>
+</html>

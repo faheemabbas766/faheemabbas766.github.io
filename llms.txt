@@ -51,4 +51,6 @@ Independent voice AI product by Faheem Abbas. Cloud-connected Android gateway, U
 - [Invoice Maker template engine](https://faheemabbas766.github.io/invoice-maker-template-editor-case-study.html): Canva-style invoice templates rendered from JSON in Flutter and scaled to every screen.
 
 ## Articles
+- [All articles](https://faheemabbas766.github.io/articles.html)
 - [Flutter Android App Links: when the application ID comes from a Gradle property](https://faheemabbas766.github.io/flutter-android-app-links-application-id.html): why Flutter reported the wrong application ID for App Links and the fix in Flutter 3.50 (flutter/flutter#189488).
+- [Flutter and android.useAndroidX: comments and spaces in gradle.properties](https://faheemabbas766.github.io/flutter-android-useandroidx-gradle-properties.html): how the Flutter tool misread AndroidX settings and the parsing fix (flutter/flutter#188372).
