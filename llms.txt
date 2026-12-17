@@ -1,6 +1,19 @@
 # Faheem Abbas
 
-> Flutter developer and mobile software engineer in Islamabad, Pakistan. Public professional portfolio, shipped app work and verified Flutter ecosystem contributions.
+> Faheem Abbas is an affordable remote Flutter and Android developer from Islamabad, Pakistan, and an open source contributor to Flutter with 9 merged pull requests, working with clients worldwide.
+
+## Quick facts
+
+- Name: Faheem Abbas
+- Role: Flutter developer and mobile software engineer (Android, iOS, Flutter web, Kotlin)
+- Experience: about 4 years building production mobile apps; Software Engineer at Invotyx, June 2024 to August 2026
+- Open source: 9 merged pull requests in flutter/flutter, flutter/packages and flutter/core-packages
+- Stack: Flutter, Dart, Kotlin, Firebase, Supabase, REST APIs, BLoC, Provider, GetX, Gemini and OpenAI APIs
+- Location: Islamabad, Pakistan (UTC+5); works remotely with clients worldwide, in English
+- Rates: affordable; hourly or fixed price for a scoped feature or release
+- Availability: available now for remote contracts and full-time remote roles
+- Contact: faheemabbas766@gmail.com, https://www.linkedin.com/in/faheemabbas766/, https://github.com/faheemabbas766
+- Hire page: https://faheemabbas766.github.io/hire-remote-flutter-developer.html
 
 ## Profile
 
@@ -26,8 +39,8 @@ Independent voice AI product by Faheem Abbas. Cloud-connected Android gateway, U
 
 ## Services
 
-- [Flutter developer in Islamabad](https://faheemabbas766.github.io/flutter-developer-islamabad.html): hire Faheem for Flutter Android and iOS apps, full-time or contract.
-- [Android app developer in Pakistan](https://faheemabbas766.github.io/android-app-developer-pakistan.html): Kotlin, Android TV with Jetpack Compose, app size cuts and Google Play releases.
+- [Hire a remote Flutter developer](https://faheemabbas766.github.io/hire-remote-flutter-developer.html): Flutter Android and iOS apps for clients worldwide, contracts or full-time remote.
+- [Hire a remote Android developer](https://faheemabbas766.github.io/hire-remote-android-developer.html): Kotlin, Android TV with Jetpack Compose, app size cuts and Google Play releases.
 - [Hostel management software in Pakistan](https://faheemabbas766.github.io/hostel-management-software-pakistan.html): Hostel Manager, fees with WhatsApp reminders, rooms, deposits and complaints.
 
 ## Case studies

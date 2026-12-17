@@ -2,7 +2,7 @@
 
 Updated: 2026-10-06
 
-Based in Islamabad, Pakistan. Available to join immediately for full-time roles and scoped contracts; remote, hybrid, onsite and relocation arrangements considered.
+Affordable remote Flutter and Android developer, open to clients worldwide. Based in Islamabad, Pakistan (UTC+5). Available to join immediately for full-time roles and scoped contracts; remote, hybrid, onsite and relocation arrangements considered.
 
 - website: https://faheemabbas766.github.io/
 - github: https://github.com/faheemabbas766
