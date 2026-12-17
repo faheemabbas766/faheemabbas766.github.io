@@ -23,3 +23,7 @@ Independent voice AI product by Faheem Abbas. Cloud-connected Android gateway, U
 - [GymDesk](https://faheemabbas766.github.io/projects.html#gymdesk): memberships, renewals, front-desk check-ins and branch roles. Demo enquiries through RexWise.
 - [Mehmaan — AI Agent for Event Halls](https://faheemabbas766.github.io/projects.html#mehmaan-ai-agent): pilot voice AI agent that answers calls, replies on Instagram and WhatsApp, and takes bookings in Urdu and English.
 - [Water Sort & Ball Sort Puzzle](https://play.google.com/store/apps/details?id=com.rexwise.colorsort): Flutter puzzle game published on Google Play under RexWise.
+
+## Case studies
+- [Hostel Manager: hostel management software case study](https://faheemabbas766.github.io/hostel-management-software-case-study.html): Flutter web app for paying boys hostels in Pakistan; owners report about 95% of monthly fees collected in the first 15 days.
+- [Real-time Urdu/English AI phone agent](https://faheemabbas766.github.io/ai-voice-phone-agent-case-study.html): live mobile calls connected to Gemini Live over SIP, RTP and WebSockets.
