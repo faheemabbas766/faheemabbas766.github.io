@@ -42,9 +42,13 @@ Independent voice AI product by Faheem Abbas. Cloud-connected Android gateway, U
 - [Hire a remote Flutter developer](https://faheemabbas766.github.io/hire-remote-flutter-developer.html): Flutter Android and iOS apps for clients worldwide, contracts or full-time remote.
 - [Hire a remote Android developer](https://faheemabbas766.github.io/hire-remote-android-developer.html): Kotlin, Android TV with Jetpack Compose, app size cuts and Google Play releases.
 - [Hostel management software in Pakistan](https://faheemabbas766.github.io/hostel-management-software-pakistan.html): Hostel Manager, fees with WhatsApp reminders, rooms, deposits and complaints.
+- [Gym management software in Pakistan](https://faheemabbas766.github.io/gym-management-software-pakistan.html): GymDesk, memberships and renewals, front-desk check-ins, member portal and role-based staff access.
 
 ## Case studies
 - [Hostel Manager: hostel management software case study](https://faheemabbas766.github.io/hostel-management-software-case-study.html): Flutter web app for paying boys hostels in Pakistan; owners report about 95% of monthly fees collected in the first 15 days.
 - [Real-time Urdu/English AI phone agent](https://faheemabbas766.github.io/ai-voice-phone-agent-case-study.html): live mobile calls connected to Gemini Live over SIP, RTP and WebSockets.
 - [Android app size optimization](https://faheemabbas766.github.io/android-app-size-optimization-case-study.html): Orion AI Chatbot Assistant, Google Play delivery size cut from about 55 MB to about 2.9 MB.
 - [Invoice Maker template engine](https://faheemabbas766.github.io/invoice-maker-template-editor-case-study.html): Canva-style invoice templates rendered from JSON in Flutter and scaled to every screen.
+
+## Articles
+- [Flutter Android App Links: when the application ID comes from a Gradle property](https://faheemabbas766.github.io/flutter-android-app-links-application-id.html): why Flutter reported the wrong application ID for App Links and the fix in Flutter 3.50 (flutter/flutter#189488).
