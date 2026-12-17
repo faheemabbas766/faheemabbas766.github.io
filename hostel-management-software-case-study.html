@@ -72,7 +72,7 @@
 <li><strong>Users:</strong> several paying boys hostels in Pakistan, on a monthly subscription.</li>
 <li><strong>My role:</strong> I designed, built, launched and support the whole product myself, from the Flutter front end to the database and hosting.</li>
 <li><strong>Result:</strong> hostel owners report that about 95% of monthly fees are now collected within the first 15 days of the month.</li>
-<li><strong>Stack:</strong> Flutter web, Firebase (Firestore and Hosting), WhatsApp reminders, PDF records, 81 automated tests.</li>
+<li><strong>Stack:</strong> Flutter web, Supabase (PostgreSQL), Firebase Hosting, WhatsApp reminders, PDF records, 81 automated tests.</li>
 </ul>
 
 <h2>The problem: hostel billing that never closed</h2>
@@ -124,7 +124,7 @@
 <h2>Tech stack and engineering</h2>
 <ul>
 <li><strong>Flutter web</strong> front end that works on phones and desktops, built for owners who are not technical.</li>
-<li><strong>Firebase Firestore</strong> with transactions, so resident, room and payment changes stay consistent; <strong>Firebase Hosting</strong> for delivery.</li>
+<li><strong>Supabase (PostgreSQL)</strong> as the backend for residents, rooms, payments and complaints, with changes kept consistent; <strong>Firebase Hosting</strong> serves the web app.</li>
 <li>Provider for state and repository classes for business operations; integer money values, proration and closed-period rules.</li>
 <li>Owner and staff access rules with activity records for accountability.</li>
 <li><strong>81 automated tests</strong> passed on 11 October 2026, covering finance, occupancy, checkout, PDF and UI. More detail is in the <a href="engineering.html">engineering notes</a>.</li>
