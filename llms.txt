@@ -24,6 +24,12 @@ Independent voice AI product by Faheem Abbas. Cloud-connected Android gateway, U
 - [Mehmaan — AI Agent for Event Halls](https://faheemabbas766.github.io/projects.html#mehmaan-ai-agent): pilot voice AI agent that answers calls, replies on Instagram and WhatsApp, and takes bookings in Urdu and English.
 - [Water Sort & Ball Sort Puzzle](https://play.google.com/store/apps/details?id=com.rexwise.colorsort): Flutter puzzle game published on Google Play under RexWise.
 
+## Services
+
+- [Flutter developer in Islamabad](https://faheemabbas766.github.io/flutter-developer-islamabad.html): hire Faheem for Flutter Android and iOS apps, full-time or contract.
+- [Android app developer in Pakistan](https://faheemabbas766.github.io/android-app-developer-pakistan.html): Kotlin, Android TV with Jetpack Compose, app size cuts and Google Play releases.
+- [Hostel management software in Pakistan](https://faheemabbas766.github.io/hostel-management-software-pakistan.html): Hostel Manager, fees with WhatsApp reminders, rooms, deposits and complaints.
+
 ## Case studies
 - [Hostel Manager: hostel management software case study](https://faheemabbas766.github.io/hostel-management-software-case-study.html): Flutter web app for paying boys hostels in Pakistan; owners report about 95% of monthly fees collected in the first 15 days.
 - [Real-time Urdu/English AI phone agent](https://faheemabbas766.github.io/ai-voice-phone-agent-case-study.html): live mobile calls connected to Gemini Live over SIP, RTP and WebSockets.
