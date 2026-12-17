@@ -93,6 +93,7 @@
 </ul>
 
 <h2>How it works: architecture</h2>
+<figure style="margin:20px 0"><img src="assets/case-studies/ai-phone-agent-architecture.webp" alt="Architecture diagram of the AI phone agent: caller, Android gateway over SIP and RTP, voice server over WebSockets with G.711 audio, Gemini Live and a dashboard" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px" /><figcaption style="opacity:.75;font-size:.9em;margin-top:6px">Call flow from the caller to Gemini Live and back, with requests saved to the dashboard.</figcaption></figure>
 <ol>
 <li><strong>Phone call:</strong> a customer calls the business's mobile number, or the agent calls them.</li>
 <li><strong>Android call gateway (Kotlin):</strong> carries the live call audio over SIP and RTP.</li>

@@ -76,6 +76,7 @@
 <p>Users pick a professional invoice template and fill in their own business details. Each template is a full canvas design, like a page made in Canva. The design data comes from the backend as JSON, so the app has to turn that data into a real, editable invoice that looks the same on every phone size. Getting positions, sizes and text to scale correctly is hard, and it is the kind of work a junior developer usually struggles with.</p>
 
 <h2>What I built: a JSON-driven invoice template renderer</h2>
+<figure style="margin:20px 0"><img src="assets/case-studies/invoice-json-canvas-scaling.webp" alt="Diagram showing an invoice template described in JSON, rendered as a full-size canvas, then scaled down to fit a phone screen" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px" /><figcaption style="opacity:.75;font-size:.9em;margin-top:6px">How a template travels from JSON to a canvas to a phone screen. A diagram of the approach, not an app screenshot.</figcaption></figure>
 <h3>Canvas from JSON</h3>
 <ul>
 <li>Read the template JSON and draw each element in Flutter, in the right place and layer order, like a Canva-style canvas.</li>
