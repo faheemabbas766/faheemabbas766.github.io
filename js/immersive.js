@@ -107,7 +107,7 @@
 
   /* 4. Sections rise out of depth as they scroll into view. */
   if (!reduce && 'IntersectionObserver' in window) {
-    const targets = document.querySelectorAll('main > section:not(.hero), .work-card, .pr-card, .service-grid article, .timeline-card, .contact-card, .value-card');
+    const targets = document.querySelectorAll('main > section:not(.hero):not(.story), .work-card, .pr-card, .service-grid article, .timeline-card, .contact-card, .value-card');
     const io = new IntersectionObserver(entries => {
       entries.forEach(en => {
         if (!en.isIntersecting) return;
