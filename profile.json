@@ -2,7 +2,7 @@
   "name": "Faheem Abbas",
   "headline": "Flutter developer and mobile software engineer",
   "location": "Islamabad, Pakistan",
-  "availability": "Available with a 30-day notice period",
+  "availability": "Available to join immediately",
   "work_arrangements": [
     "remote",
     "hybrid",
@@ -40,8 +40,8 @@
       "role": "Software Engineer",
       "organization": "Invotyx",
       "start": "2024-06",
-      "end": null,
-      "current": true
+      "end": "2026-08",
+      "current": false
     },
     {
       "role": "Independent Mobile App Developer",

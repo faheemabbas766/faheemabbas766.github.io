@@ -2,7 +2,7 @@
 
 Updated: 2026-10-06
 
-Based in Islamabad, Pakistan. Available with a 30-day notice period for full-time roles and scoped contracts; remote, hybrid, onsite and relocation arrangements considered.
+Based in Islamabad, Pakistan. Available to join immediately for full-time roles and scoped contracts; remote, hybrid, onsite and relocation arrangements considered.
 
 - website: https://faheemabbas766.github.io/
 - github: https://github.com/faheemabbas766
@@ -16,7 +16,7 @@ Flutter, Dart, Kotlin, Android TV, Firebase, REST APIs, Clean architecture, MVVM
 
 ## Experience
 
-- Software Engineer, Invotyx: 2024-06 to Present.
+- Software Engineer, Invotyx: 2024-06 to 2026-08.
 - Independent Mobile App Developer, Freelance: 2023-07 to 2024-11.
 - Flutter Developer, Final Solutions: 2022-11 to 2023-10.
 - Flutter Intern, Creative IT Park: 2021-01 to 2021-06.
@@ -191,7 +191,7 @@ Counts reflect verified merged contributions as of the update date. Product down
 
 ## Verified engineering evidence
 
-Current employment: Invotyx, June 2024–Present. Freelance work July 2023–November 2024 was part-time alongside employed roles. Flutter Android/iOS delivery includes Xcode and App Store submissions.
+Invotyx: June 2024–August 2026. Freelance work July 2023–November 2024 was part-time alongside employed roles. Flutter Android/iOS delivery includes Xcode and App Store submissions.
 
 Hostel Manager: independently built Flutter/Firebase operations app; 81 passing tests. Private implementation available for a controlled walkthrough.
 
