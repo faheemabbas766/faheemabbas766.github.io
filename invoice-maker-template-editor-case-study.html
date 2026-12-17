@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#040a14" />
+    <meta name="description" content="How Flutter developer Faheem Abbas rendered designer-made invoice templates from JSON inside the Invoice Maker: Easy Bill app, scaled to fit every phone screen." />
+    <meta name="author" content="Faheem Abbas" />
+    <meta name="keywords" content="invoice maker app, invoice template editor, Flutter canvas, JSON driven UI, server-driven UI Flutter, Canva style editor, billing app, Flutter developer Pakistan" />
+    <meta name="robots" content="index, follow, max-snippet:-1" />
+    <link rel="canonical" href="https://faheemabbas766.github.io/invoice-maker-template-editor-case-study.html" />
+    <link rel="me" href="https://github.com/faheemabbas766" />
+    <link rel="me" href="https://linkedin.com/in/faheemabbas766" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Faheem Abbas Portfolio" />
+    <meta property="og:title" content="Invoice Maker case study: JSON-driven invoice templates in Flutter | Faheem Abbas" />
+    <meta property="og:description" content="How Flutter developer Faheem Abbas rendered designer-made invoice templates from JSON inside the Invoice Maker: Easy Bill app, scaled to fit every phone screen." />
+    <meta property="og:url" content="https://faheemabbas766.github.io/invoice-maker-template-editor-case-study.html" />
+    <meta property="og:image" content="https://faheemabbas766.github.io/assets/profile-hero.jpg" />
+    <meta property="article:author" content="Faheem Abbas" />
+    <meta property="article:published_time" content="2026-12-17" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Invoice Maker case study: JSON-driven invoice templates in Flutter | Faheem Abbas" />
+    <meta name="twitter:description" content="How Flutter developer Faheem Abbas rendered designer-made invoice templates from JSON inside the Invoice Maker: Easy Bill app, scaled to fit every phone screen." />
+    <title>Invoice Maker App Case Study: JSON-Driven Canva-Style Invoice Templates in Flutter | Faheem Abbas</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" /></noscript>
+    <link href="css/styles.min.css" rel="stylesheet" />
+      <link href="css/refresh.css?v=20261006-4" rel="stylesheet" />
+  <link rel="alternate" type="text/markdown" href="https://faheemabbas766.github.io/profile.md" title="Public professional profile" />
+<link rel="alternate" type="application/json" href="https://faheemabbas766.github.io/profile.json" title="Structured public profile" />
+<link href="css/immersive.css?v=20261218-1" rel="stylesheet" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Invoice Maker: a Canva-style invoice template engine in Flutter", "description": "How Flutter developer Faheem Abbas rendered designer-made invoice templates from JSON inside the Invoice Maker: Easy Bill app, scaled to fit every phone screen.", "url": "https://faheemabbas766.github.io/invoice-maker-template-editor-case-study.html", "mainEntityOfPage": "https://faheemabbas766.github.io/invoice-maker-template-editor-case-study.html", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "inLanguage": "en", "image": "https://faheemabbas766.github.io/assets/profile-hero.jpg", "keywords": ["invoice maker app", "invoice template editor", "Flutter canvas", "JSON driven UI", "server-driven UI Flutter", "Canva style editor", "billing app", "Flutter developer Pakistan"], "author": {"@type": "Person", "@id": "https://faheemabbas766.github.io/#faheem-abbas", "name": "Faheem Abbas", "url": "https://faheemabbas766.github.io/", "jobTitle": "Flutter + Applied AI Engineer", "sameAs": ["https://github.com/faheemabbas766", "https://www.linkedin.com/in/faheemabbas766/"]}, "publisher": {"@type": "Person", "@id": "https://faheemabbas766.github.io/#faheem-abbas", "name": "Faheem Abbas"}, "about": {"@type": "MobileApplication", "name": "Invoice Maker: Easy Bill", "operatingSystem": "Android, iOS", "applicationCategory": "BusinessApplication", "url": "https://play.google.com/store/apps/details?id=com.invoice.bill.ai"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://faheemabbas766.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Projects", "item": "https://faheemabbas766.github.io/projects.html"}, {"@type": "ListItem", "position": 3, "name": "Invoice Maker case study", "item": "https://faheemabbas766.github.io/invoice-maker-template-editor-case-study.html"}]}</script>
+</head>
+  <body data-page="case-study">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">
+          <span class="brand-avatar-wrap">
+            <img class="brand-avatar" src="assets/profile-avatar-64.webp" srcset="assets/profile-avatar-64.webp 1x, assets/profile-avatar.webp 2x" alt="Faheem Abbas" width="32" height="32" decoding="async" />
+          </span>
+          Faheem Abbas
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+          <i class="bi bi-list"></i>
+        </button>
+        <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="flutter-contributors-pakistan.html">Flutter Contributor</a>
+          <a href="resume.html">Resume</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="page-shell"><article itemscope itemtype="https://schema.org/Article">
+<section class="container work-intro"><div><div class="eyebrow">Case study / Flutter UI engineering / December 2026</div>
+<h1 itemprop="headline">Invoice Maker: a Canva-style invoice template engine in Flutter</h1>
+<p itemprop="description">How invoice designs built like a Canva canvas arrive as JSON and render pixel-true inside a Flutter app, scaled for every screen.</p>
+<p>By <a href="index.html" itemprop="author">Faheem Abbas</a>, Flutter + Applied AI engineer, Islamabad · <time datetime="2026-12-17" itemprop="datePublished">17 December 2026</time></p></div></section>
+<section class="section"><div class="container" itemprop="articleBody">
+<h2>Summary</h2>
+<ul>
+<li><strong>App:</strong> Invoice Maker: Easy Bill, a business billing app on <a href="https://play.google.com/store/apps/details?hl=en_US&amp;id=com.invoice.bill.ai" target="_blank" rel="noopener noreferrer">Google Play</a> and the <a href="https://apps.apple.com/us/app/invoice-maker-easy-bill/id6742652909" target="_blank" rel="noopener noreferrer">App Store</a>, built at a company I worked for.</li>
+<li><strong>Challenge:</strong> invoice templates are designed like a Canva canvas and arrive in the app as JSON.</li>
+<li><strong>My role:</strong> I built the Flutter side that renders those designs inside the app at app size, with correct scaling, plus invoice, estimate and receipt flows.</li>
+</ul>
+
+<h2>The problem: designs made for a canvas, shown on a phone</h2>
+<p>Users pick a professional invoice template and fill in their own business details. Each template is a full canvas design, like a page made in Canva. The design data comes from the backend as JSON, so the app has to turn that data into a real, editable invoice that looks the same on every phone size. Getting positions, sizes and text to scale correctly is hard, and it is the kind of work a junior developer usually struggles with.</p>
+
+<h2>What I built: a JSON-driven invoice template renderer</h2>
+<h3>Canvas from JSON</h3>
+<ul>
+<li>Read the template JSON and draw each element in Flutter, in the right place and layer order, like a Canva-style canvas.</li>
+<li>Scale the whole design to the app's screen size, so a template made at one size fits every phone and tablet without breaking.</li>
+<li>Fill the user's data into the template: business details, items, discounts, taxes and payable totals.</li>
+</ul>
+<h3>Billing flows around it</h3>
+<ul>
+<li>Flutter UI flows for creating invoices, estimates, quotations and receipts, with payment status and validation.</li>
+<li>Business records and app-side data flows behind each document.</li>
+<li>Debugging, UI polish, regression fixes and store-release quality for a business-critical workflow.</li>
+</ul>
+
+<h2>Why it matters</h2>
+<ul>
+<li><strong>Same design everywhere:</strong> scaling keeps every invoice consistent across screen sizes.</li>
+<li><strong>Live product:</strong> the app is public on Google Play and the App Store.</li>
+</ul>
+
+<h2>Tech</h2>
+<ul>
+<li>Flutter for Android and iOS, rendering every canvas element in the app.</li>
+<li>JSON template model from the backend, scaled to the device screen.</li>
+</ul>
+<p>The source code belongs to the company, so I describe the approach here rather than share code.</p>
+
+<h2>Hire a Flutter developer for complex UI</h2>
+<p>I build Flutter apps with demanding UI: editors, canvases, server-driven screens and business workflows, for Android, iOS and web. I work remotely with clients in other time zones and I am available to join now. See the <a href="hostel-management-software-case-study.html">Hostel Manager case study</a>, the <a href="android-app-size-optimization-case-study.html">Android app size case study</a>, or <a href="contact.html">contact me</a>.</p>
+</div></section></article>
+<section class="container work-end"><div><div class="eyebrow">Available now</div><h2>Need a complex Flutter UI<br>built right?</h2><p>Full-time roles &amp; scoped contracts · Islamabad · Remote, hybrid &amp; onsite</p></div><div class="button-row"><a class="button" href="mailto:faheemabbas766@gmail.com">Email me</a><a class="button-secondary" href="projects.html">See all projects</a></div></section></main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>© 2026 Faheem Abbas. Resume, experience, and mobile product focus.</div>
+        <div class="footer-links"><a href="profile.html">Profile summary</a>
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/site.js?v=20261218-1" defer></script>
+  <script src="js/immersive.js?v=20261218-1" defer></script>
+</body>
+</html>

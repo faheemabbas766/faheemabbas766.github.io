@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#040a14" />
+    <meta name="description" content="How Faheem Abbas cut the Google Play delivery size of the Orion AI Chatbot Assistant Android app from about 55 MB to about 2.9 MB with App Bundles, R8, resource shrinking and WebP assets." />
+    <meta name="author" content="Faheem Abbas" />
+    <meta name="keywords" content="Android app size optimization, reduce APK size, Android App Bundle, R8 ProGuard, resource shrinking, WebP images, app performance, Android developer Pakistan, Flutter developer Pakistan" />
+    <meta name="robots" content="index, follow, max-snippet:-1" />
+    <link rel="canonical" href="https://faheemabbas766.github.io/android-app-size-optimization-case-study.html" />
+    <link rel="me" href="https://github.com/faheemabbas766" />
+    <link rel="me" href="https://linkedin.com/in/faheemabbas766" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Faheem Abbas Portfolio" />
+    <meta property="og:title" content="Android app size case study: about 55 MB to 2.9 MB | Faheem Abbas" />
+    <meta property="og:description" content="How Faheem Abbas cut the Google Play delivery size of the Orion AI Chatbot Assistant Android app from about 55 MB to about 2.9 MB with App Bundles, R8, resource shrinking and WebP assets." />
+    <meta property="og:url" content="https://faheemabbas766.github.io/android-app-size-optimization-case-study.html" />
+    <meta property="og:image" content="https://faheemabbas766.github.io/assets/profile-hero.jpg" />
+    <meta property="article:author" content="Faheem Abbas" />
+    <meta property="article:published_time" content="2026-12-17" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Android app size case study: about 55 MB to 2.9 MB | Faheem Abbas" />
+    <meta name="twitter:description" content="How Faheem Abbas cut the Google Play delivery size of the Orion AI Chatbot Assistant Android app from about 55 MB to about 2.9 MB with App Bundles, R8, resource shrinking and WebP assets." />
+    <title>Android App Size Optimization Case Study: 55 MB to 2.9 MB on Google Play | Faheem Abbas</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" /></noscript>
+    <link href="css/styles.min.css" rel="stylesheet" />
+      <link href="css/refresh.css?v=20261006-4" rel="stylesheet" />
+  <link rel="alternate" type="text/markdown" href="https://faheemabbas766.github.io/profile.md" title="Public professional profile" />
+<link rel="alternate" type="application/json" href="https://faheemabbas766.github.io/profile.json" title="Structured public profile" />
+<link href="css/immersive.css?v=20261218-1" rel="stylesheet" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Android app size optimization: from about 55 MB to about 2.9 MB on Google Play", "description": "How Faheem Abbas cut the Google Play delivery size of the Orion AI Chatbot Assistant Android app from about 55 MB to about 2.9 MB with App Bundles, R8, resource shrinking and WebP assets.", "url": "https://faheemabbas766.github.io/android-app-size-optimization-case-study.html", "mainEntityOfPage": "https://faheemabbas766.github.io/android-app-size-optimization-case-study.html", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "inLanguage": "en", "image": "https://faheemabbas766.github.io/assets/profile-hero.jpg", "keywords": ["Android app size optimization", "reduce APK size", "Android App Bundle", "R8 ProGuard", "resource shrinking", "WebP images", "app performance", "Android developer Pakistan", "Flutter developer Pakistan"], "author": {"@type": "Person", "@id": "https://faheemabbas766.github.io/#faheem-abbas", "name": "Faheem Abbas", "url": "https://faheemabbas766.github.io/", "jobTitle": "Flutter + Applied AI Engineer", "sameAs": ["https://github.com/faheemabbas766", "https://www.linkedin.com/in/faheemabbas766/"]}, "publisher": {"@type": "Person", "@id": "https://faheemabbas766.github.io/#faheem-abbas", "name": "Faheem Abbas"}, "about": {"@type": "MobileApplication", "name": "Orion AI - Chatbot Assistant", "operatingSystem": "Android", "applicationCategory": "ProductivityApplication", "url": "https://play.google.com/store/apps/details?id=com.smart.aichatbot.assistant"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://faheemabbas766.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Projects", "item": "https://faheemabbas766.github.io/projects.html"}, {"@type": "ListItem", "position": 3, "name": "Android app size optimization case study", "item": "https://faheemabbas766.github.io/android-app-size-optimization-case-study.html"}]}</script>
+</head>
+  <body data-page="case-study">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">
+          <span class="brand-avatar-wrap">
+            <img class="brand-avatar" src="assets/profile-avatar-64.webp" srcset="assets/profile-avatar-64.webp 1x, assets/profile-avatar.webp 2x" alt="Faheem Abbas" width="32" height="32" decoding="async" />
+          </span>
+          Faheem Abbas
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+          <i class="bi bi-list"></i>
+        </button>
+        <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="flutter-contributors-pakistan.html">Flutter Contributor</a>
+          <a href="resume.html">Resume</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="page-shell"><article itemscope itemtype="https://schema.org/Article">
+<section class="container work-intro"><div><div class="eyebrow">Case study / Android performance / December 2026</div>
+<h1 itemprop="headline">Android app size optimization: from about 55 MB to about 2.9 MB on Google Play</h1>
+<p itemprop="description">How a release engineering pass made a live AI chatbot app about 95% smaller to download, without removing features.</p>
+<p>By <a href="index.html" itemprop="author">Faheem Abbas</a>, Flutter + Applied AI engineer, Islamabad · <time datetime="2026-12-17" itemprop="datePublished">17 December 2026</time></p></div></section>
+<section class="section"><div class="container" itemprop="articleBody">
+<h2>Summary</h2>
+<ul>
+<li><strong>App:</strong> <a href="https://play.google.com/store/apps/details?id=com.smart.aichatbot.assistant" target="_blank" rel="noopener noreferrer">Orion AI - Chatbot Assistant</a>, a live AI chatbot app on Google Play, built at a company I worked for.</li>
+<li><strong>Result:</strong> Google Play delivery size went from about 55 MB to about 2.9 MB.</li>
+<li><strong>My role:</strong> I did the optimization pass: build configuration, asset clean-up and measuring every release build.</li>
+<li><strong>Proof:</strong> the app is live on Google Play, so anyone can check the download size themselves.</li>
+</ul>
+
+<h2>The problem: a heavy download for a simple app</h2>
+<p>A chatbot app should be quick to install. At about 55 MB, the app was slow to download on mobile data, took space on low-end phones and made updates heavier than they needed to be. Much of that size was assets, fonts, resources and code paths that users never needed.</p>
+
+<h2>What I did: Android app size optimization step by step</h2>
+<h3>Build and delivery</h3>
+<ul>
+<li>Shipped with Android App Bundle (AAB), so Google Play sends each phone only what it needs.</li>
+<li>Enabled ABI, screen density and language splits.</li>
+<li>Turned on R8 / ProGuard minification and resource shrinking.</li>
+</ul>
+<h3>Assets, fonts and code</h3>
+<ul>
+<li>Converted large images to WebP and removed unnecessary high-resolution drawables.</li>
+<li>Removed unused fonts and font weights, keeping only the ones the app uses.</li>
+<li>Removed unused dependencies, old modules, unused code and unused resources.</li>
+</ul>
+<h3>Measure after every step</h3>
+<ul>
+<li>Checked the packaged files with APK Analyzer and compared release builds after each change, so every saving was measured, not guessed.</li>
+</ul>
+
+<h2>Results</h2>
+<ul>
+<li><strong>About 55 MB to about 2.9 MB</strong> Google Play delivery size, roughly 95% smaller.</li>
+<li><strong>No features removed:</strong> the app kept its AI chat and tools.</li>
+<li><strong>Better for users:</strong> faster downloads, less storage, smaller updates and a smoother install on slower networks and low-end phones.</li>
+</ul>
+<p>When I shared this result on LinkedIn, many developers did not believe it was possible, so I shared the live Google Play link for them to check. The post reached over 41,000 impressions.</p>
+
+<h2>Why app size matters for your product</h2>
+<p>A smaller app is not a weaker app. Users still care about download time, storage, update size and slow networks, and a lighter install can help more people finish installing. Good engineering means shipping only what the user needs.</p>
+
+<h2>Hire an Android and Flutter developer for performance work</h2>
+<p>I build and optimize Android, iOS and Flutter apps: app size, startup time, release builds and Play Store delivery. I work remotely with clients in other time zones and I am available to join now. See the <a href="hostel-management-software-case-study.html">Hostel Manager case study</a>, the <a href="ai-voice-phone-agent-case-study.html">AI voice agent case study</a>, or <a href="contact.html">contact me</a>.</p>
+</div></section></article>
+<section class="container work-end"><div><div class="eyebrow">Available now</div><h2>Is your app too heavy<br>to download?</h2><p>Full-time roles &amp; scoped contracts · Islamabad · Remote, hybrid &amp; onsite</p></div><div class="button-row"><a class="button" href="mailto:faheemabbas766@gmail.com">Email me</a><a class="button-secondary" href="projects.html">See all projects</a></div></section></main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>© 2026 Faheem Abbas. Resume, experience, and mobile product focus.</div>
+        <div class="footer-links"><a href="profile.html">Profile summary</a>
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/site.js?v=20261218-1" defer></script>
+  <script src="js/immersive.js?v=20261218-1" defer></script>
+</body>
+</html>
