@@ -2,7 +2,7 @@
   "name": "Faheem Abbas",
   "headline": "Flutter developer and mobile software engineer",
   "location": "Islamabad, Pakistan",
-  "availability": "Available with a 30-day notice period",
+  "availability": "Open to worldwide remote, hybrid, onsite and relocation opportunities",
   "work_arrangements": [
     "remote",
     "hybrid",
@@ -14,7 +14,7 @@
   "github": "https://github.com/faheemabbas766",
   "linkedin": "https://www.linkedin.com/in/faheemabbas766/",
   "cv": "https://faheemabbas766.github.io/assets/Faheem_Abbas_Flutter_Developer_CV.pdf",
-  "updated": "2026-10-11",
+  "updated": "2026-10-20",
   "skills": [
     "Flutter",
     "Dart",
@@ -171,6 +171,23 @@
         {
           "url": "https://play.google.com/store/apps/details?id=com.kiwishorts.vr&hl=en",
           "label": "Play Store"
+        }
+      ]
+    },
+    {
+      "name": "Aura Cleaner / DeepClean iOS",
+      "category": "ios",
+      "summary": "A Flutter iOS storage cleanup product with duplicate-media cleanup, contacts and calendar tools, widget extensions, and premium upgrade flows.",
+      "url": "https://faheemabbas766.github.io/projects.html#aura-cleaner-deepclean-ios",
+      "details": [
+        "Duplicate photo and video cleanup plus contact merge utilities",
+        "Home screen widget extension with deep links back into the main app",
+        "Storage-focused UX with premium upsell and cleaning shortcuts"
+      ],
+      "links": [
+        {
+          "url": "https://apps.apple.com/us/app/aura-cleaner-clean-up-storage/id6753289051",
+          "label": "App Store"
         }
       ]
     },
